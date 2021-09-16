@@ -1,0 +1,1 @@
+<table><tbody><tr><td>url</td><td>پیشنهاد دهنده</td><td>انگلیسی</td><td>فارسی</td></tr><tr><td>&nbsp;</td><td>نیما نامداری</td><td>Direct Debit</td><td>برداشت خودکار</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
