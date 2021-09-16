@@ -1,0 +1,1 @@
+<table><tbody><tr><td>url</td><td>پیشنهادهنده/مالکیت معنوی</td><td>انگلیسی</td><td>فارسی</td></tr><tr><td>&nbsp;</td><td>نیما نامداری</td><td>Recurring Revenue</td><td>درآمد تکرار شونده</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
